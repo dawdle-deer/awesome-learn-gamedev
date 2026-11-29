@@ -461,6 +461,8 @@ Part 1](https://0fps.net/2014/02/10/replication-in-networked-games-overview-part
 
 [Houdini Isnt Scary - Part 1: Basics](https://www.youtube.com/watch?v=Tsv8UGqDibc&list=PLhyeWJ40aDkUDHDOhZQ2UkCfNiQj7hS5W&index=5) - A playlist of a Houdini tutorial series.
 
+[PixelFx Studio: Sprite Sheet Guide & MIT Pixel VFX Library](https://pixelfx.io/guides/sprite-sheets/) - Practical guide to sprite sheet grids, frame timing, pivots, and engine imports paired with 244 free MIT-licensed pixel art effects (based on Patch's pixelfx) you can preview and export in the browser.
+
 
 <br />
 
