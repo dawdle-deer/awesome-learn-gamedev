@@ -490,6 +490,9 @@ Part 1](https://0fps.net/2014/02/10/replication-in-networked-games-overview-part
 [Smithsonian Open Access](https://www.si.edu/openaccess) - A massive repository of 3D and 2D digital resources from the Smithsonian Institute archives, such as photos and 3D scans of historical objects. Perfect for reference and creative commons reuse!
 
 
+[Mint Free 3D Models](https://mint.gg/free-3d-models) - A free CC0 1.0 repository of ~5,470 downloadable 3D GLB models across 38 categories for game development, Blender, and Three.js with no account required.
+
+
 [Ultimate Commission Guide for Artists](https://web.archive.org/web/20241002013115/https://www.nadiaxel.com/post/ultimate-art-commission-guide) - If you want to open yourself up for commission work, this is a godsend.
 
 
