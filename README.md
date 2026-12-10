@@ -261,6 +261,9 @@ More huge lists of resources, with many, many more incredible things! Some of th
 [AI Game Dev.com](https://web.archive.org/web/20190107192021/http://aigamedev.com/page/free-features/page/3/) - An AI development community with lots of resources. It only exists on the internet archive, so be wary of outdated knowledge and broken links.
 
 
+[Vehicle Fundamentals](https://vehicle-fundamentals.prototypeeverything.com/) - Free documentation on vehicle physics for games: everything you need to build your own raycast car controller, from suspension and tire grip to steering, engine, gearbox, brakes and driving assists. Every chapter has the formulas, interactive demos and code that works in any engine.
+
+
 <br />
 
 
