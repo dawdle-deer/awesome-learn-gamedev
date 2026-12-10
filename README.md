@@ -748,6 +748,9 @@ Royalty Free Game Art! Don't forget to check the license.
 [Bosca Ceoil](https://boscaceoil.net/) - A very simplistic and limited but fast, free, and fun audio program for chiptune music! 
 
 
+[Seamless Game Audio Loops & RIFF smpl Chunks](https://jameswilliamhoward3-wq.github.io/latch-and-dial-demos/guides/seamless-game-audio-loops-riff-smpl.html) - Practical guide to removing DC offset, eliminating loop seam clicks with equal-power crossfades, and embedding RIFF `smpl` loop points for Unity and Godot.
+
+
 [GDC Freebies](https://sonniss.com/gameaudiogdc#1605030813191-c5a1f3d0-8baf) - Royalty free SFX samples from GDC.
 
 
