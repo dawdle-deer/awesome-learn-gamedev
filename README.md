@@ -261,6 +261,9 @@ More huge lists of resources, with many, many more incredible things! Some of th
 [AI Game Dev.com](https://web.archive.org/web/20190107192021/http://aigamedev.com/page/free-features/page/3/) - An AI development community with lots of resources. It only exists on the internet archive, so be wary of outdated knowledge and broken links.
 
 
+[GameSkill Interactive Game-Feel Labs](https://gameskill.dev/labs) - 28 free 60fps interactive browser sandboxes demonstrating gameplay feel and combat programming side by side (coyote time & jump buffering, enemy attack-token directors, boss phase locks, damped-spring card physics, and roguelike deck-dilution sims, with [MIT reference specs](https://github.com/gdfsdjj145/awesome-game-skill)).
+
+
 <br />
 
 
