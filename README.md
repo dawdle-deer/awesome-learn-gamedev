@@ -231,6 +231,8 @@ More huge lists of resources, with many, many more incredible things! Some of th
 
 [How to make Games for Gameboy](https://laroldsjubilantjunkyard.com/tutorials/how-to-make-a-gameboy-game/) - A comprehensive tutorial series on developing games for the Gameboy. Also includes links to other relevant tutorial series, such as one on C programming.
 
+[Unreal Nova Academy](https://unrealnovaacademy.com) - Independent academy with project-based Unreal Engine 5 courses for beginners aged 13 and up; no programming experience needed for the beginner course.
+
 
 [Understanding ECS](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/understanding-component-entity-systems-r3013/) - A blog post about Entity Component System design and implementation.
 
