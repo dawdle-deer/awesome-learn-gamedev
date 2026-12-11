@@ -517,6 +517,9 @@ Part 1](https://0fps.net/2014/02/10/replication-in-networked-games-overview-part
 [LoSpec](https://lospec.com/) 🟪 - A Pixel Art gold mine (Job Board, Pallette Database, Tutorials, Resources, and more).
 
 
+[OKLab Palette & Shared-Arc Pixel/Vector Studio](https://playcolorbynumber.com/pixel-color-by-number) - Free zero-upload browser tool and [open-source OKLab palette quantization helper](https://github.com/soler-yang/color-by-number-palette) for reducing reference art into clean indexed pixel grids, bead palettes, and shared-arc vector regions.
+
+
 [Proko Figure Drawing Fundamentals](https://www.youtube.com/playlist?list=PLR2KBLDDnZz3Ec8LZ66IDS--P9g3TdwOM) 🟪 - An exhaustive series on drawing people from a reputable channel.
 
 
