@@ -76,6 +76,7 @@ Disclaimer: I'm a technical artist and gameplay programmer, so most resources ar
 ## General 
 
 <br />
+- [GTA Cheats 6](https://gtacheats6.com/) - Structured reference database of Grand Theft Auto cheat codes, vehicle mechanics, and platform guides.
 
 ### [New to game development? Start here](https://allurious.itch.io/cheatsheets2018) 💠🟪
 
