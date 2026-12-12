@@ -834,6 +834,8 @@ Royalty free music! Don't forget to check the license.
 
 <br />
 
+[Indiely Steam Guides](https://getindiely.com/blog) - Free practical guides to Steam store pages, capsule artwork, wishlist reporting, and launch preparation, with worked examples and linked browser tools.
+
 ## Job Hunting and Career
 
 <br />
