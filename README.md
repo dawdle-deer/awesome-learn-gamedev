@@ -427,6 +427,9 @@ Part 1](https://0fps.net/2014/02/10/replication-in-networked-games-overview-part
 [Shaderquest](https://halisavakis.com/category/shaderquest/) - A guide series from a blog about tech art.
 
 
+[BlenderAPI 3D & Render Glossary](https://blenderapi.com/render-glossary/) - Short explainers on PBR textures, normal and roughness maps, subsurface scattering and other rendering terms, with in-browser tools for making normal maps and picking light color temperatures.
+
+
 <br />
 
 
