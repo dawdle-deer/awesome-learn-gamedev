@@ -694,6 +694,8 @@ Royalty Free Game Art! Don't forget to check the license.
 
 [Daily UI](https://www.dailyui.co/) - A 100-day daily UI design challenge.
 
+[FreeUI 9-Slice HUD Frame Guide](https://freeui.net/guides/sliced-frame/) - Interactive 9-slice frame-width preview (fixed 16 px border) with a downloadable practice SVG frame, Godot 4 setup steps, and CSS `border-image` example.
+
 
 <br />
 
