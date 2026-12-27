@@ -748,6 +748,9 @@ Royalty Free Game Art! Don't forget to check the license.
 [Bosca Ceoil](https://boscaceoil.net/) - A very simplistic and limited but fast, free, and fun audio program for chiptune music! 
 
 
+[Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-login browser 8-track synth, drum machine, and groovebox with 96 presets and instant MIDI export for sketching game music.
+
+
 [GDC Freebies](https://sonniss.com/gameaudiogdc#1605030813191-c5a1f3d0-8baf) - Royalty free SFX samples from GDC.
 
 
