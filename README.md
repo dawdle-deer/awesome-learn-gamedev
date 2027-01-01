@@ -567,6 +567,9 @@ Royalty-Free Textures, Models, HDRIs, and Assets!
 - [HDRIs, Textures, and Models](https://polyhaven.com/)
 
 
+[Normal Map vs Bump Map](https://normalmapdesk.com/normal-map-vs-bump-map/) - A side-by-side comparison of how height and surface direction describe the same brick wall.
+
+
 <br />
 
 
